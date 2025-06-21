@@ -1,3 +1,3 @@
 # 中文 
 
-## [1.快速开始](https://github.com/zhpanvip/BannerViewPager/wiki/06.快速开始)
+## [1.快速开始](https://github.com/zhpanvip/CalendarView/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
